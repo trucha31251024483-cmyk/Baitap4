@@ -1,0 +1,37 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Baitap4_Control flow statements\1.cs" />
+    <Compile Remove="Baitap4_Control flow statements\2.cs" />
+    <Compile Remove="Baitap4_Control flow statements\3.cs" />
+    <Compile Remove="Baitap4_Control flow statements\4.cs" />
+    <Compile Remove="Baitap4_Control flow statements\5.1.cs" />
+    <Compile Remove="Baitap4_Control flow statements\5.2.cs" />
+    <Compile Remove="Baitap4_Control flow statements\5.3.cs" />
+    <Compile Remove="Baitap4_Control flow statements\6.cs" />
+    <Compile Remove="Baitap4_Control flow statements\7.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="Baitap4_Control flow statements\1.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="Baitap4_Control flow statements\2.cs" />
+    <None Include="Baitap4_Control flow statements\3.cs" />
+    <None Include="Baitap4_Control flow statements\4.cs" />
+    <None Include="Baitap4_Control flow statements\5.1.cs" />
+    <None Include="Baitap4_Control flow statements\5.2.cs" />
+    <None Include="Baitap4_Control flow statements\5.3.cs" />
+    <None Include="Baitap4_Control flow statements\6.cs" />
+    <None Include="Baitap4_Control flow statements\7.cs" />
+  </ItemGroup>
+
+</Project>
